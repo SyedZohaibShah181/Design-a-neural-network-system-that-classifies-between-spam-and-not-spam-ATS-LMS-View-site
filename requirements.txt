@@ -1,0 +1,11 @@
+# Roll number:PSEB-2026-010729  Name: Syed Zohaib Shah   Date:12/12/2026
+
+torch>=2.0
+torchvision
+pandas
+numpy
+scikit-learn
+beautifulsoup4
+fastapi
+uvicorn
+joblib
